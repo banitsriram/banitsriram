@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Animated night sky: a constellation network passing packets above teal mountains, with a signal tower and a crescent moon — Banit Sriram Ambati" />
+  <img src="assets/banner.svg" width="100%" alt="Animated night sky: a homelab antenna beams packets up into a constellation network above teal mountains, under a crescent moon. Banit Sriram Ambati." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1300&color=6FC2B6&center=true&vCenter=true&width=680&lines=Capturing+raw+packets+in+C;Coordinating+AI+agents+over+plain+git;Running+a+24%2F7+home-lab+on+a+recycled+laptop;Learning+in+public+%C2%B7+Bengaluru" alt="Typing intro" />
+  <img src="assets/typing.svg" width="100%" alt="Terminal line cycling through what I work on: packet capture in C, coordinating AI agents over git, a homelab on a recycled laptop, learning in public." />
 </p>
 
 <p align="center">
@@ -12,20 +12,17 @@
   <img src="https://komarev.com/ghpvc/?username=banitsriram&label=visitors&color=123230&style=for-the-badge" alt="Profile views" />
 </p>
 
-## 🌙 About me
+### `~/about`
 
-- 🔭 Learning in public, open source contributor in the making
-- 🛰 Into systems and networks: raw packet capture, zero-copy IPC, home-lab servers
-- 🤖 Building with AI agents: multi-agent coordination, RAG, LLM tooling
-- 📍 Bengaluru · open to opportunities
+Learning in public, and an open source contributor in the making. I like building things from the wire up: raw packet capture, zero-copy IPC, home-lab servers. Lately that also means tooling for AI agents: multi-agent coordination, RAG and local LLMs. Based in Bengaluru and open to opportunities.
 
-## 🛠 Tech stack
+### `~/stack`
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,c,java,react,nextjs,fastapi,docker,linux,ubuntu,html,git,github,vscode&theme=dark&perline=8" alt="Skills" /></a>
+  <img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, JavaScript, C, Java. Systems: Linux, Docker, Tailscale, AF_PACKET, shared-memory IPC. Web: React, Next.js, FastAPI, Node, WebGL. AI: agents, RAG, fine-tuning, Ollama, Claude Code." />
 </p>
 
-## 🏔 Featured projects
+### `~/projects`
 
 <p align="center">
   <a href="https://github.com/banitsriram/voidwalker"><img src="assets/cards/voidwalker.svg" width="48%" alt="voidwalker" /></a>
@@ -37,7 +34,7 @@
 </p>
 
 <details>
-  <summary><b>🧭 Currently exploring — click to expand</b></summary>
+  <summary><code>~/now</code> &nbsp;what I'm exploring (click)</summary>
   <br>
 
 - Traffic-authenticity models and tool-using investigator agents
@@ -47,7 +44,7 @@
 
 </details>
 
-## 📈 Activity
+### `~/activity`
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=banitsriram&background=020C0E&border=123230&stroke=123230&ring=6FC2B6&fire=B08A4A&currStreakNum=CFE3DF&sideNums=CFE3DF&currStreakLabel=6FC2B6&sideLabels=9FB8B4&dates=5F7F7B" alt="GitHub streak" />

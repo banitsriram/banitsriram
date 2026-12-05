@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="204" viewBox="0 0 900 204">
+<style>text{font:400 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.k{fill:#6fc2b6} .v{fill:#cfe3df} .c{fill:#c9a25a} .m{fill:#4f716f}
+.r{opacity:0;animation:in .5s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}</style>
+<rect x=".5" y=".5" width="899" height="203" rx="8" fill="#020c0e" stroke="#123230"/>
+<text x="40" y="32"><tspan class="c">$</tspan><tspan class="v"> cat ~/.stack</tspan></text>
+<line x1="40" x2="860" y1="44" y2="44" stroke="#123230"/>
+<g class="r" style="animation-delay:0.50s"><text class="k" x="40" y="64">languages</text><text class="v" x="190" y="64">python · typescript · javascript · c · java</text></g><g class="r" style="animation-delay:0.85s"><text class="k" x="40" y="94">systems</text><text class="v" x="190" y="94">linux · docker · tailscale · af_packet · shared-memory ipc</text></g><g class="r" style="animation-delay:1.20s"><text class="k" x="40" y="124">web</text><text class="v" x="190" y="124">react · next.js · fastapi · node · webgl</text></g><g class="r" style="animation-delay:1.55s"><text class="k" x="40" y="154">ai</text><text class="v" x="190" y="154">agents · rag · fine-tuning · ollama · claude code</text></g>
+</svg>
